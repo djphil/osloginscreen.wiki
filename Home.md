@@ -1,4 +1,4 @@
-<h1>OpenSim Login Screen v0.1 by djphil (CC-BY-NC-SA 4.0)</h1>
+<h1>OpenSim Login Screen v0.1</h1>
 Welcome to the OpenSim Login Screen wiki!
 
 <h2>Features</h2>
