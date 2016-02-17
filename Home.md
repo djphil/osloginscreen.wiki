@@ -6,8 +6,8 @@ Welcome to the OpenSim Login Screen wiki!
 
 <article>
     <h2>Features</h2>
-    * Display Logo<br />
-    * Display Region list<br />
+* Display Logo<br />
+* Display Region list<br />
     * Display Grid Status<br />
     * Display Total users<br />
     * Display Total regions<br />
