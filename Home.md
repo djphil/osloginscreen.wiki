@@ -1,18 +1,15 @@
-Welcome to the osloginscreen wiki!
-
 <section>
 <article>
-<h1><?php echo $ossearch; ?> <span class="pull-right">Help</span></h1>
-Coming soon ...
+<h1>OpenSim Login Screen <span class="pull-right">Help</span></h1>
+Welcome to the OpenSim Login Screen wiki!
 </article>
 
 <article>
     <h2>Features</h2>
-    SQLite 3 and Mysql compatible<br />
-    Create illimited events<br />
-    Outworld Search Engine<br />
-    Inworld Search Engine<br />
-    More coming ...
+    Display Logo<br />
+    Display Region list<br />
+    Display Grid Status<br />
+    Display Total users, total regions, visitors, user online, objects prims assets<br />
 
     <h3>Inworld:</h3>
     <a class="btn btn-default btn-success btn-xs" href="inc/search-inworld.php" target="_blank">
@@ -36,43 +33,11 @@ Coming soon ...
     <h3>Robust.ini</h3>
     <pre>
     [GridInfoService]
-    ; For ossearch custom search engine
-    search = "${Const|BaseURL}/ossearch/inc/search-inworld.php"
+    ; login page: optional: if it exists it will be used to tell the client to use
+    ; this as splash page
+    ; welcome = ${Const|BaseURL}/welcome
+	welcome = "${Const|BaseURL}/osloginscreen"
     </pre>
-    <h3>OpenSim.ini</h3>
-    <pre>
-    [DataSnapshot]
-    index_sims = true
-    data_exposure = all
-    gridname = "OwiGrid"
-    default_snapshot_period = 3600
-    snapshot_cache_directory = "DataSnapshot"
-    data_services = "${Const|BaseURL}/inc/register.php"
-
-    [Search]
-    Module = "OpenSimSearch";
-    SearchURL = "${Const|BaseURL}/ossearch/inc/query.php"
-    </pre>
-</article>
-
-<article id="AddEvent">
-    <h2>Add Event</h2>
-    Only the region/parcel owner is authorised to add a event to the OpenSim Search.
-    <ol>
-        <li>...</li>
-        <li>...</li>
-        <li>...</li>
-    </ol>
-</article>
-
-<article id="RemoveEvent">
-    <h2>Remove Event</h2>
-    Only the region/parcel owner is authorised to remove a event from the OpenSim Search.
-    <ol>
-        <li>...</li>
-        <li>...</li>
-        <li>...</li>
-    </ol>
 </article>
 
 <article>
@@ -84,10 +49,4 @@ Coming soon ...
     <h2>Credit</h2>
     Philippe Lemaire (djphil)
 </article>
-
-<article>
-    <h2>Donation</h2>
-    <?php include_once("inc/paypal.php"); ?>
-</article>
-
 </section>
