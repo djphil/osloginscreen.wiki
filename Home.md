@@ -17,7 +17,7 @@ Welcome to the OpenSim Login Screen wiki!
 Mysql, Php5, Apache
 
 <h2>Download</h2>
-<a class="btn btn-default btn-success btn-xs" href="https://github.com/djphil/osloginscreen" target="_blank">
+<a class="btn btn-default btn-success btn-xs" href="https://github.com/djphil/osloginscreen">
 <i class="glyphicon glyphicon-save"></i> GithHub</a> Source Code
 
 <h2>Install</h2>
