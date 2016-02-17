@@ -1,19 +1,21 @@
 <section>
 <article>
-<h1>OpenSim Login Screen <span class="pull-right">Help</span></h1>
+<h1>OpenSim Login Screen v0.1 by djphil (CC-BY-NC-SA 4.0)</h1>
 Welcome to the OpenSim Login Screen wiki!
 </article>
 
 <article>
     <h2>Features</h2>
-    Display Logo<br />
-    Display Region list<br />
-    Display Grid Status<br />
-    Display Total users, total regions, visitors, user online, objects prims assets<br />
-
-    <h3>Inworld:</h3>
-    <a class="btn btn-default btn-success btn-xs" href="inc/search-inworld.php" target="_blank">
-    <i class="glyphicon glyphicon-eye-open"></i> Demo</a>
+    * Display Logo<br />
+    * Display Region list<br />
+    * Display Grid Status<br />
+    * Display Total users<br />
+    * Display Total regions<br />
+    * Display Total visitors (24h and 30 Days)<br />
+    * Display Total user online<br />
+    * Display Total objects<br />
+    * Display Total prims<br />
+    * Display Total assets<br />
 </article>
 
 <article>
