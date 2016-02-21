@@ -21,7 +21,7 @@ Mysql, Php5, Apache
 
 <h2>Download</h2>
 <a class="btn btn-default btn-success btn-xs" href="https://github.com/djphil/osloginscreen">
-<i class="glyphicon glyphicon-save"></i> GithHub</a> Source Code
+<i class="glyphicon glyphicon-save"></i> GitHub</a> Source Code
 
 <h2>Install</h2>
 <h3>Robust.ini</h3>
