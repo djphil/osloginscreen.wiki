@@ -1,6 +1,7 @@
 <h1>OpenSim Login Screen v0.1</h1>
 Welcome to the OpenSim Login Screen wiki!
-
+<h2>Demo</h2>
+![OpenSim Login Screen v0.1](https://github.com/djphil/osloginscreen/blob/master/img/screenshot.png?raw=true)
 <h2>Features</h2>
 * Display Logo<br />
 * Display Region list<br />
@@ -15,9 +16,6 @@ Welcome to the OpenSim Login Screen wiki!
 
 <h2>Requierment</h2>
 Mysql, Php5, Apache
-
-<h2>Demo</h2>
-![OpenSim Login Screen v0.1](https://github.com/djphil/osloginscreen/blob/master/img/screenshot.png?raw=true)
 
 <h2>Download</h2>
 <a class="btn btn-default btn-success btn-xs" href="https://github.com/djphil/osloginscreen">
