@@ -1,18 +1,23 @@
 <h1>OpenSim Login Screen v0.1</h1>
 Welcome to the OpenSim Login Screen wiki!
 <h2>Demo</h2>
-![OpenSim Login Screen v0.1](https://github.com/djphil/osloginscreen/blob/master/img/screenshot.png?raw=true)
+![OpenSim Login Screen v0.2](https://github.com/djphil/osloginscreen/blob/master/img/screenshot.png?raw=true)
 <h2>Features</h2>
 * Display Logo<br />
 * Display Region list<br />
 * Display Grid Status<br />
 * Display Total users<br />
-* Display Total regions<br />
+* Display Total regions (Single and Var<br />
 * Display Total visitors (24h and 30 Days)<br />
-* Display Total user online<br />
+* Display Total user online (Local and Hypergrid)<br />
 * Display Total objects<br />
 * Display Total prims<br />
 * Display Total assets<br />
+* Responsive<br />
+* Dynamic Css<br />
+* Transparency<br />
+* Fade In<br />
+* and more ...
 
 <h2>Requierment</h2>
 Mysql, Php5, Apache
