@@ -7,7 +7,7 @@ Welcome to the OpenSim Login Screen wiki!
 * Display Region list<br />
 * Display Grid Status<br />
 * Display Total users<br />
-* Display Total regions (Single and Var<br />
+* Display Total regions (Single and Var)<br />
 * Display Total visitors (24h and 30 Days)<br />
 * Display Total user online (Local and Hypergrid)<br />
 * Display Total objects<br />
