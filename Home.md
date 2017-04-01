@@ -1,7 +1,9 @@
 <h1>OpenSim Login Screen v0.2</h1>
 Welcome to the OpenSim Login Screen wiki!
 <h2>Demo</h2>
+
 ![OpenSim Login Screen v0.2](https://github.com/djphil/osloginscreen/blob/master/img/screenshot.png?raw=true)
+
 <h2>Features</h2>
 * Display Logo<br />
 * Display Region list<br />
