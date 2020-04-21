@@ -23,7 +23,8 @@ Welcome to the OpenSim Login Screen wiki!
 * and more ...
 
 <h2>Requierment</h2>
-Mysql, Php5, Apache
+Mysql, Php5, Apache<br />
+OpenSimulator v0.9.x
 
 <h2>Download</h2>
 <a class="btn btn-default btn-success btn-xs" href="https://github.com/djphil/osloginscreen">
