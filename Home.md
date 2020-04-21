@@ -19,6 +19,7 @@ Welcome to the OpenSim Login Screen wiki!
 * Dynamic Css<br />
 * Transparency<br />
 * Fade In<br />
+* Matrix<br />
 * and more ...
 
 <h2>Requierment</h2>
