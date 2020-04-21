@@ -29,6 +29,8 @@ Mysql, Php5, Apache
 <i class="glyphicon glyphicon-save"></i> GitHub</a> Source Code
 
 <h2>Install</h2>
+* Edit the config.php file and configure it
+
 <h3>Robust.ini</h3>
 <pre>
     [GridInfoService]
