@@ -4,7 +4,7 @@ Welcome to the OpenSim Login Screen wiki!
 
 <h2>Demo</h2>
 
-![OpenSim Login Screen v0.3](https://github.com/djphil/osloginscreen/blob/master/img/screenshot.png?raw=true)
+![OpenSim Login Screen v0.3](https://github.com/djphil/osloginscreen/blob/master/img/screenshot/screenshot_01.png?raw=true)
 
 <h2>Features</h2>
 
